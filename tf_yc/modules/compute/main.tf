@@ -1,5 +1,5 @@
 resource "yandex_compute_instance" "vm-a" {
-  name        = "${var.vm_name}-${count.index}"
+  name        = "${var.env}-${var.vm_name}-${count.index}"
   platform_id = var.vm_platform
 
   count = var.vm_count
