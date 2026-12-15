@@ -1,6 +1,6 @@
 variable "env" {
   type    = string
-  default = "DEVELOPMENT"
+  default = "PRODUCTION"
 }
 
 variable "az" {
